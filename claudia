@@ -1,0 +1,28 @@
+# Mi Primer Proyecto Java
+
+Bienvenido a mi primer proyecto en Java. Este repositorio contiene ejemplos y ejercicios de programación en Java.
+
+## 📋 Contenido
+
+- Ejemplos básicos de Java
+- Ejercicios de programación
+- Proyectos prácticos
+
+## 🛠️ Requisitos
+
+- Java 11 o superior
+- Maven (opcional)
+
+## 🚀 Cómo usar
+
+1. Clona el repositorio
+2. Navega a la carpeta del proyecto
+3. Compila los archivos Java
+4. Ejecuta los programas
+
+```bash
+# Compilar
+javac src/Main.java
+
+# Ejecutar
+java -cp src Main
